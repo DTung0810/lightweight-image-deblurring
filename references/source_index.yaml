@@ -1,0 +1,11 @@
+datasets:
+  gopro: https://seungjunnah.github.io/Datasets/gopro.html
+  hide: https://github.com/joanshen0508/HA_deblur
+implementations:
+  natten: https://github.com/SHI-Labs/NATTEN/tree/3b54c76185904f3cb59a49fff7bc044e4513d106
+  piq: https://github.com/photosynthesis-team/piq/tree/v0.8.0
+  ssim: https://www.cns.nyu.edu/~lcv/ssim/
+  vif: https://live.ece.utexas.edu/research/Quality/VIF.htm
+environment:
+  torch: https://pytorch.org/get-started/previous-versions/#v280
+  uv: https://docs.astral.sh/uv/

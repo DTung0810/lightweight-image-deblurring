@@ -1,0 +1,9 @@
+checkpoint:
+  every_n_seconds: 300
+  keep_recent: 2
+monitoring:
+  tensorboard_enabled: true
+  tensorboard_step_interval: 20
+session:
+  max_seconds: null
+  stop_grace_seconds: 120

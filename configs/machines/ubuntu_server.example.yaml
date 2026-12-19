@@ -1,0 +1,29 @@
+machine_id: ubuntu_server
+paths:
+  gopro_root: ./GOPRO_dataset
+  hide_root: ./HIDE_dataset
+  output_root: ./outputs
+  cache_root: ./data/cache
+device:
+  cuda_index: 0
+convolution:
+  backend: torch
+  channels: [128]
+  workspace_mib: 4608
+  plan_file: null
+  dmfn_pointwise: false
+  fused_norm: false
+loader:
+  num_workers: 4
+  pin_memory: true
+  persistent_workers: true
+  prefetch_factor: 2
+session:
+  max_seconds: null
+  stop_grace_seconds: 120
+checkpoint:
+  every_n_seconds: 300
+  keep_recent: 2
+monitoring:
+  tensorboard_enabled: true
+  tensorboard_step_interval: 20

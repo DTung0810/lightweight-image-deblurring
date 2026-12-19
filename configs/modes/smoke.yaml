@@ -1,0 +1,4 @@
+epochs: 1
+train_limit: 7
+gopro_limit: 2
+evaluation_every: 1

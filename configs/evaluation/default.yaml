@@ -1,0 +1,8 @@
+batch_size: 1
+native_resolution: true
+padding: reflect_bottom_right_4
+best_metric: psnr
+tie_break: later_epoch
+min_dimension: 161
+metrics: [psnr, ssim, ms_ssim, vif, mse]
+ms_ssim_version: 0.8.0

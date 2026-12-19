@@ -1,0 +1,5 @@
+epochs: 3000
+ablation_epochs: 2600
+train_limit: null
+gopro_limit: null
+evaluation_every: 100

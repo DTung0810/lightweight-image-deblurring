@@ -1,0 +1,15 @@
+epochs: 3000
+batch_size: 4
+drop_last: false
+seed: 100
+precision: fp32
+amp: false
+accumulation: 1
+learning_rate: 0.0001
+betas: [0.9, 0.999]
+eps: 1.0e-8
+weight_decay: 0.0
+lr_step_epochs: 500
+lr_gamma: 0.5
+lambda_fft: 0.1
+fft_norm: backward

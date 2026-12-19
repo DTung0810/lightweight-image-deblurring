@@ -1,0 +1,90 @@
+{
+  "baseline": {
+    "run_id": "baseline_s100",
+    "seed": 100,
+    "history_end_epoch": 2600,
+    "checkpoint_id": "baseline_s100_e2600",
+    "checkpoint_epoch": 2600,
+    "evaluations": {
+      "gopro": {
+        "evaluation_id": "baseline_s100_e2600_gopro",
+        "num_images": 1111,
+        "file": "history/final_results.csv"
+      },
+      "hide": {
+        "evaluation_id": "baseline_s100_e2600_hide",
+        "num_images": 2025,
+        "file": "history/final_results.csv"
+      }
+    },
+    "reference_weights": {
+      "file": "models/baseline/model_weights.pt"
+    }
+  },
+  "rotation0": {
+    "run_id": "rotation0_s100",
+    "seed": 100,
+    "history_end_epoch": 2600,
+    "checkpoint_id": "rotation0_s100_e2600",
+    "checkpoint_epoch": 2600,
+    "evaluations": {
+      "gopro": {
+        "evaluation_id": "rotation0_s100_e2600_gopro",
+        "num_images": 1111,
+        "file": "history/final_results.csv"
+      },
+      "hide": {
+        "evaluation_id": "rotation0_s100_e2600_hide",
+        "num_images": 2025,
+        "file": "history/final_results.csv"
+      }
+    },
+    "reference_weights": {
+      "file": "models/rotation0/model_weights.pt"
+    }
+  },
+  "one_stage": {
+    "run_id": "one_stage_s100",
+    "seed": 100,
+    "history_end_epoch": 2600,
+    "checkpoint_id": "one_stage_s100_e2600",
+    "checkpoint_epoch": 2600,
+    "evaluations": {
+      "gopro": {
+        "evaluation_id": "one_stage_s100_e2600_gopro",
+        "num_images": 1111,
+        "file": "history/final_results.csv"
+      },
+      "hide": {
+        "evaluation_id": "one_stage_s100_e2600_hide",
+        "num_images": 2025,
+        "file": "history/final_results.csv"
+      }
+    },
+    "reference_weights": {
+      "file": "models/one_stage/model_weights.pt"
+    }
+  },
+  "no_dinat": {
+    "run_id": "no_dinat_s100",
+    "seed": 100,
+    "history_end_epoch": 2600,
+    "checkpoint_id": "no_dinat_s100_e2600",
+    "checkpoint_epoch": 2600,
+    "evaluations": {
+      "gopro": {
+        "evaluation_id": "no_dinat_s100_e2600_gopro",
+        "num_images": 1111,
+        "file": "history/final_results.csv"
+      },
+      "hide": {
+        "evaluation_id": "no_dinat_s100_e2600_hide",
+        "num_images": 2025,
+        "file": "history/final_results.csv"
+      }
+    },
+    "reference_weights": {
+      "file": "models/no_dinat/model_weights.pt"
+    }
+  }
+}

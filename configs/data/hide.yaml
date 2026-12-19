@@ -1,0 +1,6 @@
+test_count: 2025
+blur_variant: hide_original
+sharp_directory: GT
+test_split: test
+test_directories: [test-close-ups, test-long-shot]
+decoder_version: 11.3.0

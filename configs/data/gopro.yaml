@@ -1,0 +1,11 @@
+train_split: train
+test_split: test
+train_count: 2103
+test_count: 1111
+blur_variant: blur_gamma
+sharp_directory: sharp
+crop_size: 256
+augment: false
+decoder_version: 11.3.0
+shuffle_rng: deblur-shuffle-v1
+crop_rng: deblur-crop-v1

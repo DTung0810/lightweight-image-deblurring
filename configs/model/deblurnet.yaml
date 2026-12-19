@@ -1,0 +1,20 @@
+stages: 2
+rotation_angle: 90
+decoder_block: dinat
+encoder:
+  shallow: {channels: 32, resblocks: 2}
+  middle: {channels: 64, resblocks: 3}
+  deep: {channels: 128, resblocks: 7}
+decoder:
+  deep: {channels: 128, dinat_blocks: 8, heads: 8, dilations: [1, 9, 1, 9, 1, 9, 1, 9]}
+  middle: {channels: 64, dinat_blocks: 6, heads: 4, dilations: [1, 18, 1, 18, 1, 18]}
+  shallow: {channels: 32, dinat_blocks: 4, heads: 2, dilations: [1, 36, 1, 36]}
+kernel_size: 3
+head_dim: 16
+layer_norm_eps: 1.0e-5
+gate_kernel_size: 3
+dmfn_expansion: 1
+relative_position_bias: true
+skip_activation: false
+initialization: torch_2_8_cpu_fp32_a09
+backend: triton_fused_rpb
